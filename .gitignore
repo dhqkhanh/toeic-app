@@ -1,0 +1,22 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+*.xcresult
+
+# macOS
+.DS_Store
+
+# Personal assistant settings
+.claude/settings.local.json
+
+# Safety net: restricted TOEIC source material must never enter Git (ADR-0002).
+# Change these rules only through an approved content-loading spec.
+/LocalContent/
+*.pdf
+*.zip
+*.mp3
+*.m4a
+*.wav
+*.docx
